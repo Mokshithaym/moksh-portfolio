@@ -1,0 +1,189 @@
+<div class="grid-bg"></div>
+<div class="glow-orb"></div>
+
+<header class="topbar">
+  <div class="wrap nav-inner">
+    <div class="logo"><span class="dot"></span> moksh.dev</div>
+    <nav class="links">
+      <a href="#experience"><span class="idx">01</span>Experience</a>
+      <a href="#projects"><span class="idx">02</span>Projects</a>
+      <a href="#skills"><span class="idx">03</span>Skills</a>
+      <a href="#education"><span class="idx">04</span>Education</a>
+      <a href="#contact"><span class="idx">05</span>Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <section class="hero" style="border-top:none; padding-top:88px;">
+    <div class="eyebrow"><span class="pulse"></span> OPEN TO FULL-STACK / IT ROLES</div>
+    <h1 class="name">Mokshitha <span>Y M</span></h1>
+    <div class="role">Full Stack Developer <span class="sep">/</span> React · Node.js · Angular <span class="sep">/</span> Data &amp; Dashboards</div>
+    <p class="pitch">I build products the way I build reports: reliable, fast, and built around the numbers that actually matter. Recently cut reporting turnaround by 40% across four departments — now looking to bring that same rigor to full-stack engineering teams.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="mailto:mokshithaym@gmail.com">Email me →</a>
+      <a class="btn btn-ghost" href="https://github.com/Mokshithaym/login-api" target="_blank" rel="noopener">View GitHub</a>
+      <a class="btn btn-ghost" href="https://linkedin.com/in/mokshitha-y-m3" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+
+    <div class="kpi-grid reveal" [class.in]="kpiVisible" #kpiGrid>
+      <div class="kpi-card" *ngFor="let kpi of kpis">
+        <div class="kpi-label">{{ kpi.label }}</div>
+        <div class="kpi-value">{{ kpi.displayValue }}{{ kpi.suffix }}</div>
+        <svg class="sparkline" viewBox="0 0 100 28" preserveAspectRatio="none"><path [attr.d]="kpi.path" fill="none" stroke-width="2"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="sec-head reveal" [class.in]="visible['exp-head']" appReveal (visible)="visible['exp-head']=true">
+      <span class="sec-tag">01 · deploy log</span>
+      <h2 class="sec-title">Experience</h2>
+    </div>
+
+    <div class="log-entry reveal" [class.in]="visible['exp-entry']" appReveal (visible)="visible['exp-entry']=true">
+      <div class="log-top">
+        <div class="log-role">Full Stack Web Developer <span style="color:var(--text-muted);">&#64;</span> <span class="log-company">Saige Solutions</span></div>
+        <div class="log-date">Feb 2026 – Jun 2026</div>
+      </div>
+      <div class="tool-tags">
+        <span class="tag">Figma</span><span class="tag">Node.js</span><span class="tag">SQL</span><span class="tag">Angular</span>
+      </div>
+      <ul class="log-list">
+        <li>Standardized and processed a dataset of <strong>100,000+ rows</strong> across multiple regions to support weekly analytics, enabling business teams to track KPIs across geography and time.</li>
+        <li>Designed dynamic web-based reporting templates with lookup and pivot logic, <strong>cutting reporting time by 40%</strong> across 4 departments.</li>
+        <li>Built and maintained interactive dashboards visualizing revenue trends, customer mix, and monthly performance, used regularly by managers and analysts across business units.</li>
+        <li>Partnered with <strong>4 analysts and 2 senior managers</strong> to define and validate 6 core KPIs, improving report reliability and strategic alignment.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="sec-head reveal" [class.in]="visible['proj-head']" appReveal (visible)="visible['proj-head']=true">
+      <span class="sec-tag">02 · builds</span>
+      <h2 class="sec-title">Academic Projects</h2>
+    </div>
+
+    <div class="proj-grid">
+      <div class="proj-card reveal" [class.in]="visible['proj1']" appReveal (visible)="visible['proj1']=true">
+        <div class="proj-title">Real-Time Chat Application</div>
+        <span class="proj-date">Feb 2024 – May 2024 · Full-Stack</span>
+        <p>Real-time messaging app built with <strong>React</strong> on the frontend and <strong>Node.js + Express</strong> with <strong>Socket.IO</strong> for instant, low-latency delivery.</p>
+        <p>User authentication, one-to-one and group chats, and real-time message delivery via WebSockets.</p>
+        <p><strong>MongoDB</strong> for persistent storage of users and messages, JWT-based authentication, and a responsive UI.</p>
+        <div class="tool-tags" style="margin-top:16px;">
+          <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">Socket.IO</span><span class="tag">MongoDB</span><span class="tag">JWT</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal" [class.in]="visible['proj2']" appReveal (visible)="visible['proj2']=true">
+        <div class="proj-title">Electricity Theft Detection Using AI/ML</div>
+        <span class="proj-date">Aug 2025 – Nov 2025 · Data / ML</span>
+        <p>AI/ML-based detection system using historical smart meter data to identify abnormal consumption patterns and potential theft.</p>
+        <p>Implemented and compared <strong>Random Forest, SVM, and Logistic Regression</strong> for anomaly detection, improving identification accuracy.</p>
+        <p>Data preprocessing and feature engineering to reduce false positives; Python-based solution with visualization and reporting for utilities.</p>
+        <div class="tool-tags" style="margin-top:16px;">
+          <span class="tag">Python</span><span class="tag">Random Forest</span><span class="tag">SVM</span><span class="tag">Logistic Regression</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="sec-head reveal" [class.in]="visible['skills-head']" appReveal (visible)="visible['skills-head']=true">
+      <span class="sec-tag">03 · system status</span>
+      <h2 class="sec-title">Technical Skills</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-panel reveal" [class.in]="visible['sk1']" appReveal (visible)="visible['sk1']=true">
+        <div class="skill-panel-head">Languages &amp; Frameworks</div>
+        <div class="pill-row">
+          <span class="pill">Java</span><span class="pill">Python</span><span class="pill">JavaScript</span><span class="pill">React</span><span class="pill">Node.js</span><span class="pill">Angular</span><span class="pill">Express</span>
+        </div>
+      </div>
+      <div class="skill-panel reveal" [class.in]="visible['sk2']" appReveal (visible)="visible['sk2']=true">
+        <div class="skill-panel-head">Web</div>
+        <div class="pill-row">
+          <span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">Socket.IO</span><span class="pill">RESTful APIs</span>
+        </div>
+      </div>
+      <div class="skill-panel reveal" [class.in]="visible['sk3']" appReveal (visible)="visible['sk3']=true">
+        <div class="skill-panel-head">Databases</div>
+        <div class="pill-row">
+          <span class="pill">MySQL</span><span class="pill">SQL</span><span class="pill">MongoDB</span>
+        </div>
+      </div>
+      <div class="skill-panel reveal" [class.in]="visible['sk4']" appReveal (visible)="visible['sk4']=true">
+        <div class="skill-panel-head">Tools</div>
+        <div class="pill-row">
+          <span class="pill">Git</span><span class="pill">Figma</span><span class="pill">Power BI</span><span class="pill">Agile / Scrum</span><span class="pill">CI/CD basics</span>
+        </div>
+      </div>
+      <div class="skill-panel reveal" [class.in]="visible['sk5']" appReveal (visible)="visible['sk5']=true">
+        <div class="skill-panel-head">Core CS</div>
+        <div class="pill-row">
+          <span class="pill">Data Structures</span><span class="pill">Algorithms</span><span class="pill">OOP</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION + CERTS -->
+  <section id="education">
+    <div class="sec-head reveal" [class.in]="visible['edu-head']" appReveal (visible)="visible['edu-head']=true">
+      <span class="sec-tag">04 · records</span>
+      <h2 class="sec-title">Education &amp; Certifications</h2>
+    </div>
+
+    <div class="edu-cert-grid">
+      <div class="panel reveal" [class.in]="visible['edu1']" appReveal (visible)="visible['edu1']=true">
+        <div class="edu-row">
+          <div>
+            <div class="edu-deg">Master of Computer Applications</div>
+            <div class="edu-school">In progress</div>
+          </div>
+          <div class="edu-cgpa">CGPA 9.0</div>
+        </div>
+        <div class="edu-row">
+          <div>
+            <div class="edu-deg">Bachelor of Computer Applications</div>
+            <div class="edu-school">Mangalore University · Graduated Jun 2024</div>
+          </div>
+          <div class="edu-cgpa">CGPA 9.09</div>
+        </div>
+      </div>
+
+      <div class="panel reveal" [class.in]="visible['edu2']" appReveal (visible)="visible['edu2']=true">
+        <ul class="cert-list">
+          <li><strong>Software Engineering Certificate</strong> — Coursera (2025): system design, coding best practices, version control, Agile</li>
+          <li><strong>Research Methodology &amp; IPR</strong> — VTU</li>
+          <li><strong>Microsoft Power BI</strong> — Udemy</li>
+          <li><strong>Full Stack Web Development</strong> — Mind Luster</li>
+          <li><strong>Agile Development and Scrum</strong> — SAP</li>
+          <li><strong>Cybersecurity</strong> — Cisco</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <footer id="contact">
+    <div class="eyebrow reveal" style="justify-content:center;" [class.in]="visible['contact']" appReveal (visible)="visible['contact']=true"><span class="pulse"></span> 05 · CONTACT</div>
+    <h2 class="contact-title reveal" [class.in]="visible['contact']">Let's build something reliable.</h2>
+    <p class="contact-sub reveal" [class.in]="visible['contact']">Open to full-stack and IT roles — happy to talk about the work above or what's next.</p>
+    <div class="contact-row reveal" [class.in]="visible['contact']">
+      <a class="btn btn-primary" href="mailto:mokshithaym@gmail.com">mokshithaym&#64;gmail.com</a>
+      <a class="btn btn-ghost" href="tel:9945438955">9945438955</a>
+      <a class="btn btn-ghost" href="https://linkedin.com/in/mokshitha-y-m3" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-ghost" href="https://github.com/Mokshithaym/login-api" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="foot-meta">© 2026 Mokshitha Y M · Built with intention, not a template.</div>
+  </footer>
+
+</main>
